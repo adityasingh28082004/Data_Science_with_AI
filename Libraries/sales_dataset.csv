@@ -1,0 +1,13 @@
+Order_ID,Product,Category,Quantity,Unit_Price,Order_Date,City
+1,Laptop,Electronics,2.0,55000.0,2026-01-05,Bhopal
+2,Phone,Electronics,3.0,18000.0,2026-01-06,Indore
+3,Chair,Furniture,5.0,2500.0,2026-01-07,Jabalpur
+4,Desk,Furniture,2.0,7000.0,2026-01-08,Bhopal
+5,Headphones,Electronics,4.0,1500.0,2026-01-09,Indore
+6,Laptop,Electronics,1.0,55000.0,2026-01-10,Jabalpur
+7,Phone,Electronics,2.0,18000.0,2026-01-11,Bhopal
+8,Chair,Furniture,3.0,2500.0,2026-01-12,Indore
+9,Desk,Furniture,,7000.0,2026-01-13,Jabalpur
+10,Headphones,Electronics,5.0,1500.0,2026-01-14,
+11,Phone,Electronics,2.0,18000.0,2026-01-11,Bhopal
+12,Tablet,Electronics,2.0,,2026-01-15,Indore
