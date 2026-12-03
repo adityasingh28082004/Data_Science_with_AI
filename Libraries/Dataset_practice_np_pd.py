@@ -112,5 +112,21 @@ cleaned_dataset['Order_Date'] = pd.to_datetime(cleaned_dataset['Order_Date'])
 # print(cleaned_dataset['Order_Date'].dt.year)
 # print(cleaned_dataset['Order_Date'].dt.month)
 # print(cleaned_dataset['Order_Date'].dt.day)
-print(cleaned_dataset['Order_Date'].dt.day_name())
-print(cleaned_dataset['Order_Date'].dt.month_name())
+# print(cleaned_dataset['Order_Date'].dt.day_name())
+# print(cleaned_dataset['Order_Date'].dt.month_name())
+
+cleaned_dataset['Day_Name'] = cleaned_dataset['Order_Date'].dt.day_name()
+# print(cleaned_dataset[["Order_Date", "Day_Name"]])
+
+revenue = cleaned_dataset.groupby('Day_Name')['total_sale'].sum()
+# print(revenue)
+
+# print(revenue.sort_values(ascending = False))
+
+date = cleaned_dataset["Order_Date"].between('2026-01-10' , '2026-01-15')
+# print(cleaned_dataset[date])
+
+Filtering = (cleaned_dataset['Category'] == 'Electronics') & (cleaned_dataset ['total_sale'] > 20000)
+# print(cleaned_dataset[Filtering])
+
+print(cleaned_dataset.to_csv('cleaned_sales_data.csv'))

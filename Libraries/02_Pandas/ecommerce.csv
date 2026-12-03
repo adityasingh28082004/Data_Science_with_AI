@@ -1,0 +1,31 @@
+Order_ID,Date,Customer,City,Category,Product,Quantity,Price,Discount,Payment,Rating
+101,2025-01-05,Aditya,Indore,Electronics,Laptop,1,55000,10,UPI,5
+102,2025-01-06,Rahul,Bhopal,Clothing,T-Shirt,3,599,5,Cash,4
+103,2025-01-08,Priya,Satna,Electronics,Mobile,2,18000,10,UPI,5
+104,2025-01-10,Amit,Indore,Books,Python Book,2,500,0,Card,4
+105,2025-01-12,Neha,Delhi,Clothing,Jeans,1,1500,15,UPI,3
+106,2025-01-15,Rohit,Mumbai,Electronics,Headphones,2,2000,5,Card,4
+107,2025-01-18,Pooja,Pune,Home,Table,1,4500,10,Cash,5
+108,2025-01-20,Ankit,Satna,Books,SQL Book,3,600,0,UPI,4
+109,2025-01-22,Simran,Indore,Clothing,Shoes,1,2500,20,Card,5
+110,2025-01-25,Vikas,Bhopal,Electronics,Keyboard,2,1200,5,UPI,3
+111,2025-02-02,Aditya,Indore,Books,Python Book,1,500,0,UPI,5
+112,2025-02-05,Rahul,Delhi,Home,Chair,2,1800,10,Cash,4
+113,2025-02-08,Priya,Pune,Clothing,T-Shirt,4,599,5,Card,4
+114,2025-02-10,Amit,Satna,Electronics,Laptop,1,55000,15,UPI,5
+115,2025-02-12,Neha,Mumbai,Books,SQL Book,2,600,0,Cash,3
+116,2025-02-15,Rohit,Indore,Home,Table,1,4500,10,Card,4
+117,2025-02-18,Pooja,Bhopal,Electronics,Mobile,1,18000,5,UPI,5
+118,2025-02-20,Ankit,Delhi,Clothing,Jeans,2,1500,10,Cash,4
+119,2025-02-22,Simran,Pune,Books,Statistics Book,1,700,0,Card,5
+120,2025-02-25,Vikas,Satna,Electronics,Headphones,1,2000,5,UPI,3
+121,2025-03-02,Aditya,Indore,Electronics,Mobile,1,18000,10,UPI,5
+122,2025-03-05,Rahul,Bhopal,Books,SQL Book,2,600,0,Cash,4
+123,2025-03-08,Priya,Delhi,Home,Chair,1,1800,5,Card,4
+124,2025-03-10,Amit,Pune,Clothing,Shoes,2,2500,15,UPI,5
+125,2025-03-12,Neha,Satna,Electronics,Keyboard,1,1200,0,Cash,3
+126,2025-03-15,Rohit,Mumbai,Books,Python Book,3,500,10,Card,4
+127,2025-03-18,Pooja,Indore,Home,Table,2,4500,5,UPI,5
+128,2025-03-20,Ankit,Bhopal,Clothing,T-Shirt,2,599,0,Cash,4
+129,2025-03-22,Simran,Delhi,Electronics,Laptop,1,55000,10,Card,5
+130,2025-03-25,Vikas,Pune,Books,Statistics Book,2,700,5,UPI,4

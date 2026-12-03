@@ -375,4 +375,10 @@ df = pd.DataFrame(data)
 # print(result)
 
 result = df[df["Salary"].between(40000,55000)]
-print(result)
+# print(result)
+
+df = pd.read_csv(r'D:\Data_science_with_AI\Libraries\02_Pandas\quantative.csv')
+# print(df)
+
+df1 = df.to_excel("quantative.xlsx",index = False)
+print(df1)
